@@ -25,8 +25,8 @@
 
 /* Begin PBXFileReference section */
 		8777F0D72E639DD5006BE9A9 /* Hypermac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hypermac.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		8777F0E52E639DD6006BE9A9 /* HyprappleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HypermacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		8777F0EF2E639DD6006BE9A9 /* HyprappleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HypermacUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8777F0E52E639DD6006BE9A9 /* HypermacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HypermacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8777F0EF2E639DD6006BE9A9 /* HypermacUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HypermacUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -86,8 +86,8 @@
 			isa = PBXGroup;
 			children = (
 				8777F0D72E639DD5006BE9A9 /* Hypermac.app */,
-				8777F0E52E639DD6006BE9A9 /* HyprappleTests.xctest */,
-				8777F0EF2E639DD6006BE9A9 /* HyprappleUITests.xctest */,
+				8777F0E52E639DD6006BE9A9 /* HypermacTests.xctest */,
+				8777F0EF2E639DD6006BE9A9 /* HypermacUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -137,7 +137,7 @@
 			packageProductDependencies = (
 			);
 			productName = HypermacTests;
-			productReference = 8777F0E52E639DD6006BE9A9 /* HyprappleTests.xctest */;
+			productReference = 8777F0E52E639DD6006BE9A9 /* HypermacTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 		8777F0EE2E639DD6006BE9A9 /* HypermacUITests */ = {
@@ -160,7 +160,7 @@
 			packageProductDependencies = (
 			);
 			productName = HypermacUITests;
-			productReference = 8777F0EF2E639DD6006BE9A9 /* HyprappleUITests.xctest */;
+			productReference = 8777F0EF2E639DD6006BE9A9 /* HypermacUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */

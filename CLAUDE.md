@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a native macOS application called "Hypermac" that adds features found in Omarchy Linux and Hyprland such as window management and global keybindings. Built with SwiftUI and currently starting from the standard Hello World template, using the new Swift Testing framework introduced in iOS 18.
+This is a native macOS menu bar application called "Hypermac" that adds features found in Omarchy Linux and Hyprland such as window management and global keybindings. Built with SwiftUI as a background service with no dock icon, using the new Swift Testing framework introduced in iOS 18. The app should run entirely in the background with only a menu bar icon for user interaction.
 
 ## Project Documentation
 
@@ -65,7 +65,9 @@ The project uses Swift Testing (new in iOS 18/Xcode 16) rather than XCTest for u
 
 ## App Configuration
 
+- **Menu Bar Application**: No dock icon, background service only (`LSUIElement = true`)
 - The app is sandboxed with entitlements for read-only file access
-- Supports both iOS and macOS deployment targets
-- Uses SwiftUI for the user interface
-- Standard iOS/macOS app structure with WindowGroup scene
+- Supports macOS deployment target only (not iOS)
+- Uses SwiftUI for minimal UI components (menu bar interface)
+- Architecture: Background service with NSStatusItem menu bar integration
+- No persistent windows - all interaction through menu bar dropdown
