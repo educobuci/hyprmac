@@ -3,9 +3,16 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
+
 This is a native macOS application called "Hypermac" that adds features found in Omarchy Linux and Hyprland such as window management and global keybindings. Built with SwiftUI and currently starting from the standard Hello World template, using the new Swift Testing framework introduced in iOS 18.
 
+## Project Documentation
+
+- `docs/PROJECT.md` - Comprehensive design and implementation plan for building a Hyprland-like window manager overlay for macOS using only Apple-official APIs. Contains detailed feature mapping, architecture, implementation phases, and API references.
+- `docs/HYPRLAND_LOGIC_ANALYSIS.md` - Analysis of window management logic in Omarchy and Hyprland, explaining how tiling layouts work, focus management, window rules, and keyboard shortcuts. Essential reading for understanding the target behavior to replicate.
+
 ## Project Structure
+
 - `Hypermac/` - Main application source code
   - `HypermacApp.swift` - App entry point with `@main` attribute
   - `ContentView.swift` - Main UI view with basic Hello World content
@@ -18,6 +25,7 @@ This is a native macOS application called "Hypermac" that adds features found in
 ## Development Commands
 
 ### Building
+
 ```bash
 # Build the app (iOS Simulator)
 xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=iOS Simulator,name=iPhone 15' build
@@ -27,6 +35,7 @@ xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=m
 ```
 
 ### Testing
+
 ```bash
 # Run unit tests
 xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=iOS Simulator,name=iPhone 15' test
@@ -39,19 +48,23 @@ xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=i
 ```
 
 ### Code Analysis
+
 ```bash
 # Analyze code for issues
 xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=iOS Simulator,name=iPhone 15' analyze
 ```
 
 ## Testing Framework
+
 The project uses Swift Testing (new in iOS 18/Xcode 16) rather than XCTest for unit tests. Key differences:
+
 - Uses `@Test` attribute instead of test method naming convention
 - Uses `#expect(...)` for assertions instead of `XCTAssert`
 - Import `Testing` framework instead of `XCTest` for unit tests
 - UI tests still use XCTest framework
 
 ## App Configuration
+
 - The app is sandboxed with entitlements for read-only file access
 - Supports both iOS and macOS deployment targets
 - Uses SwiftUI for the user interface
