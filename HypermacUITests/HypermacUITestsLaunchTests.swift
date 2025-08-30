@@ -1,13 +1,13 @@
 //
-//  HyprappleUITestsLaunchTests.swift
-//  HyprappleUITests
+//  HypermacUITestsLaunchTests.swift
+//  HypermacUITests
 //
 //  Created by Eduardo Cobuci on 30/08/25.
 //
 
 import XCTest
 
-final class HyprappleUITestsLaunchTests: XCTestCase {
+final class HypermacUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true

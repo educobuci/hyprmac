@@ -12,37 +12,37 @@
 			containerPortal = 8777F0CF2E639DD5006BE9A9 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 8777F0D62E639DD5006BE9A9;
-			remoteInfo = Hyprapple;
+			remoteInfo = Hypermac;
 		};
 		8777F0F02E639DD6006BE9A9 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 8777F0CF2E639DD5006BE9A9 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 8777F0D62E639DD5006BE9A9;
-			remoteInfo = Hyprapple;
+			remoteInfo = Hypermac;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		8777F0D72E639DD5006BE9A9 /* Hyprapple.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hyprapple.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		8777F0E52E639DD6006BE9A9 /* HyprappleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HyprappleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		8777F0EF2E639DD6006BE9A9 /* HyprappleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HyprappleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8777F0D72E639DD5006BE9A9 /* Hypermac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hypermac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8777F0E52E639DD6006BE9A9 /* HyprappleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HypermacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8777F0EF2E639DD6006BE9A9 /* HyprappleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HypermacUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		8777F0D92E639DD5006BE9A9 /* Hyprapple */ = {
+		8777F0D92E639DD5006BE9A9 /* Hypermac */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Hyprapple;
+			path = Hypermac;
 			sourceTree = "<group>";
 		};
-		8777F0E82E639DD6006BE9A9 /* HyprappleTests */ = {
+		8777F0E82E639DD6006BE9A9 /* HypermacTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HyprappleTests;
+			path = HypermacTests;
 			sourceTree = "<group>";
 		};
-		8777F0F22E639DD6006BE9A9 /* HyprappleUITests */ = {
+		8777F0F22E639DD6006BE9A9 /* HypermacUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HyprappleUITests;
+			path = HypermacUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,9 +75,9 @@
 		8777F0CE2E639DD5006BE9A9 = {
 			isa = PBXGroup;
 			children = (
-				8777F0D92E639DD5006BE9A9 /* Hyprapple */,
-				8777F0E82E639DD6006BE9A9 /* HyprappleTests */,
-				8777F0F22E639DD6006BE9A9 /* HyprappleUITests */,
+				8777F0D92E639DD5006BE9A9 /* Hypermac */,
+				8777F0E82E639DD6006BE9A9 /* HypermacTests */,
+				8777F0F22E639DD6006BE9A9 /* HypermacUITests */,
 				8777F0D82E639DD5006BE9A9 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,7 +85,7 @@
 		8777F0D82E639DD5006BE9A9 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8777F0D72E639DD5006BE9A9 /* Hyprapple.app */,
+				8777F0D72E639DD5006BE9A9 /* Hypermac.app */,
 				8777F0E52E639DD6006BE9A9 /* HyprappleTests.xctest */,
 				8777F0EF2E639DD6006BE9A9 /* HyprappleUITests.xctest */,
 			);
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8777F0D62E639DD5006BE9A9 /* Hyprapple */ = {
+		8777F0D62E639DD5006BE9A9 /* Hypermac */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8777F0F92E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "Hyprapple" */;
+			buildConfigurationList = 8777F0F92E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "Hypermac" */;
 			buildPhases = (
 				8777F0D32E639DD5006BE9A9 /* Sources */,
 				8777F0D42E639DD5006BE9A9 /* Frameworks */,
@@ -108,18 +108,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				8777F0D92E639DD5006BE9A9 /* Hyprapple */,
+				8777F0D92E639DD5006BE9A9 /* Hypermac */,
 			);
-			name = Hyprapple;
+			name = Hypermac;
 			packageProductDependencies = (
 			);
-			productName = Hyprapple;
-			productReference = 8777F0D72E639DD5006BE9A9 /* Hyprapple.app */;
+			productName = Hypermac;
+			productReference = 8777F0D72E639DD5006BE9A9 /* Hypermac.app */;
 			productType = "com.apple.product-type.application";
 		};
-		8777F0E42E639DD6006BE9A9 /* HyprappleTests */ = {
+		8777F0E42E639DD6006BE9A9 /* HypermacTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8777F0FC2E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "HyprappleTests" */;
+			buildConfigurationList = 8777F0FC2E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "HypermacTests" */;
 			buildPhases = (
 				8777F0E12E639DD6006BE9A9 /* Sources */,
 				8777F0E22E639DD6006BE9A9 /* Frameworks */,
@@ -131,18 +131,18 @@
 				8777F0E72E639DD6006BE9A9 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				8777F0E82E639DD6006BE9A9 /* HyprappleTests */,
+				8777F0E82E639DD6006BE9A9 /* HypermacTests */,
 			);
-			name = HyprappleTests;
+			name = HypermacTests;
 			packageProductDependencies = (
 			);
-			productName = HyprappleTests;
+			productName = HypermacTests;
 			productReference = 8777F0E52E639DD6006BE9A9 /* HyprappleTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		8777F0EE2E639DD6006BE9A9 /* HyprappleUITests */ = {
+		8777F0EE2E639DD6006BE9A9 /* HypermacUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8777F0FF2E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "HyprappleUITests" */;
+			buildConfigurationList = 8777F0FF2E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "HypermacUITests" */;
 			buildPhases = (
 				8777F0EB2E639DD6006BE9A9 /* Sources */,
 				8777F0EC2E639DD6006BE9A9 /* Frameworks */,
@@ -154,12 +154,12 @@
 				8777F0F12E639DD6006BE9A9 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				8777F0F22E639DD6006BE9A9 /* HyprappleUITests */,
+				8777F0F22E639DD6006BE9A9 /* HypermacUITests */,
 			);
-			name = HyprappleUITests;
+			name = HypermacUITests;
 			packageProductDependencies = (
 			);
-			productName = HyprappleUITests;
+			productName = HypermacUITests;
 			productReference = 8777F0EF2E639DD6006BE9A9 /* HyprappleUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 8777F0D22E639DD5006BE9A9 /* Build configuration list for PBXProject "Hyprapple" */;
+			buildConfigurationList = 8777F0D22E639DD5006BE9A9 /* Build configuration list for PBXProject "Hypermac" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8777F0D62E639DD5006BE9A9 /* Hyprapple */,
-				8777F0E42E639DD6006BE9A9 /* HyprappleTests */,
-				8777F0EE2E639DD6006BE9A9 /* HyprappleUITests */,
+				8777F0D62E639DD5006BE9A9 /* Hypermac */,
+				8777F0E42E639DD6006BE9A9 /* HypermacTests */,
+				8777F0EE2E639DD6006BE9A9 /* HypermacUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		8777F0E72E639DD6006BE9A9 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 8777F0D62E639DD5006BE9A9 /* Hyprapple */;
+			target = 8777F0D62E639DD5006BE9A9 /* Hypermac */;
 			targetProxy = 8777F0E62E639DD6006BE9A9 /* PBXContainerItemProxy */;
 		};
 		8777F0F12E639DD6006BE9A9 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 8777F0D62E639DD5006BE9A9 /* Hyprapple */;
+			target = 8777F0D62E639DD5006BE9A9 /* Hypermac */;
 			targetProxy = 8777F0F02E639DD6006BE9A9 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -392,7 +392,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = Hyprapple/Hyprapple.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Hypermac/Hypermac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -404,7 +404,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = educobuci.Hyprapple;
+				PRODUCT_BUNDLE_IDENTIFIER = educobuci.Hypermac;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -417,7 +417,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = Hyprapple/Hyprapple.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Hypermac/Hypermac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -429,7 +429,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = educobuci.Hyprapple;
+				PRODUCT_BUNDLE_IDENTIFIER = educobuci.Hypermac;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -446,11 +446,11 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = educobuci.HyprappleTests;
+				PRODUCT_BUNDLE_IDENTIFIER = educobuci.HypermacTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hyprapple.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hyprapple";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hypermac.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hypermac";
 			};
 			name = Debug;
 		};
@@ -463,11 +463,11 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = educobuci.HyprappleTests;
+				PRODUCT_BUNDLE_IDENTIFIER = educobuci.HypermacTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hyprapple.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hyprapple";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hypermac.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hypermac";
 			};
 			name = Release;
 		};
@@ -478,11 +478,11 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = educobuci.HyprappleUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = educobuci.HypermacUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TEST_TARGET_NAME = Hyprapple;
+				TEST_TARGET_NAME = Hypermac;
 			};
 			name = Debug;
 		};
@@ -493,18 +493,18 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = educobuci.HyprappleUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = educobuci.HypermacUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
-				TEST_TARGET_NAME = Hyprapple;
+				TEST_TARGET_NAME = Hypermac;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		8777F0D22E639DD5006BE9A9 /* Build configuration list for PBXProject "Hyprapple" */ = {
+		8777F0D22E639DD5006BE9A9 /* Build configuration list for PBXProject "Hypermac" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8777F0F72E639DD6006BE9A9 /* Debug */,
@@ -513,7 +513,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8777F0F92E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "Hyprapple" */ = {
+		8777F0F92E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "Hypermac" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8777F0FA2E639DD6006BE9A9 /* Debug */,
@@ -522,7 +522,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8777F0FC2E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "HyprappleTests" */ = {
+		8777F0FC2E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "HypermacTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8777F0FD2E639DD6006BE9A9 /* Debug */,
@@ -531,7 +531,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8777F0FF2E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "HyprappleUITests" */ = {
+		8777F0FF2E639DD6006BE9A9 /* Build configuration list for PBXNativeTarget "HypermacUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8777F1002E639DD6006BE9A9 /* Debug */,

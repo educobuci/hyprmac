@@ -4,7 +4,8 @@
       "Bash(xcodebuild:*)",
       "Bash(swift:*)",
       "Read(/Users/dudu/Library/Developer/Xcode/DerivedData/**)",
-      "Bash(open:*)"
+      "Bash(open:*)",
+      "Bash(mv:*)"
     ],
     "deny": [],
     "ask": []

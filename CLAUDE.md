@@ -3,45 +3,45 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
-This is a native macOS application called "Hyprapple" that adds features found in Omarchy Linux and Hyprland such as window management and global keybindings. Built with SwiftUI and currently starting from the standard Hello World template, using the new Swift Testing framework introduced in iOS 18.
+This is a native macOS application called "Hypermac" that adds features found in Omarchy Linux and Hyprland such as window management and global keybindings. Built with SwiftUI and currently starting from the standard Hello World template, using the new Swift Testing framework introduced in iOS 18.
 
 ## Project Structure
-- `Hyprapple/` - Main application source code
-  - `HyprappleApp.swift` - App entry point with `@main` attribute
+- `Hypermac/` - Main application source code
+  - `HypermacApp.swift` - App entry point with `@main` attribute
   - `ContentView.swift` - Main UI view with basic Hello World content
-  - `Hyprapple.entitlements` - App sandbox entitlements (read-only file access)
+  - `Hypermac.entitlements` - App sandbox entitlements (read-only file access)
   - `Assets.xcassets/` - App icons, accent colors, and image assets
-- `HyprappleTests/` - Unit tests using Swift Testing framework
-- `HyprappleUITests/` - UI tests using XCTest framework
-- `Hyprapple.xcodeproj/` - Xcode project configuration
+- `HypermacTests/` - Unit tests using Swift Testing framework
+- `HypermacUITests/` - UI tests using XCTest framework
+- `Hypermac.xcodeproj/` - Xcode project configuration
 
 ## Development Commands
 
 ### Building
 ```bash
 # Build the app (iOS Simulator)
-xcodebuild -project Hyprapple.xcodeproj -scheme Hyprapple -destination 'platform=iOS Simulator,name=iPhone 15' build
+xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=iOS Simulator,name=iPhone 15' build
 
 # Build for macOS
-xcodebuild -project Hyprapple.xcodeproj -scheme Hyprapple -destination 'platform=macOS' build
+xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=macOS' build
 ```
 
 ### Testing
 ```bash
 # Run unit tests
-xcodebuild -project Hyprapple.xcodeproj -scheme Hyprapple -destination 'platform=iOS Simulator,name=iPhone 15' test
+xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=iOS Simulator,name=iPhone 15' test
 
 # Run only unit tests (excluding UI tests)
-xcodebuild -project Hyprapple.xcodeproj -scheme Hyprapple -destination 'platform=iOS Simulator,name=iPhone 15' -only-testing:HyprappleTests test
+xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=iOS Simulator,name=iPhone 15' -only-testing:HypermacTests test
 
 # Run only UI tests
-xcodebuild -project Hyprapple.xcodeproj -scheme Hyprapple -destination 'platform=iOS Simulator,name=iPhone 15' -only-testing:HyprappleUITests test
+xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=iOS Simulator,name=iPhone 15' -only-testing:HypermacUITests test
 ```
 
 ### Code Analysis
 ```bash
 # Analyze code for issues
-xcodebuild -project Hyprapple.xcodeproj -scheme Hyprapple -destination 'platform=iOS Simulator,name=iPhone 15' analyze
+xcodebuild -project Hypermac.xcodeproj -scheme Hypermac -destination 'platform=iOS Simulator,name=iPhone 15' analyze
 ```
 
 ## Testing Framework

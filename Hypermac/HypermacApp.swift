@@ -1,6 +1,6 @@
 //
-//  HyprappleApp.swift
-//  Hyprapple
+//  HypermacApp.swift
+//  Hypermac
 //
 //  Created by Eduardo Cobuci on 30/08/25.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct HyprappleApp: App {
+struct HypermacApp: App {
     init() {
         setupGlobalKeybindings()
     }
